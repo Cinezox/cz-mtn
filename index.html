@@ -184,7 +184,7 @@ h2 { font-size: 1.0625rem; font-weight: 600; letter-spacing: -.01em; }
 
   <main>
     <section>
-      <h1 id="title">On revient à 16h.</h1>
+      <h1 id="title">On revient à 17h.</h1>
 
       <div class="countdown" id="countdown" role="timer" aria-label="Temps restant avant le retour">
         <div><b id="hours">00</b><span>heures</span></div>
@@ -193,7 +193,7 @@ h2 { font-size: 1.0625rem; font-weight: 600; letter-spacing: -.01em; }
       </div>
 
       <p class="lede">Cinezox est en maintenance. On installe la <strong>mise à jour 2027</strong> : on revoit tout le site pour qu’il soit bien meilleur qu’avant.</p>
-      <p class="lede">Retour prévu <strong>mercredi 30 décembre à 16h</strong> (heure française). Merci de votre patience, on revient plus fort.</p>
+      <p class="lede">Retour prévu <strong>mercredi 30 décembre à 17h</strong> (heure française). Merci de votre patience, on revient plus fort.</p>
     </section>
 
     <section class="changes">
@@ -213,7 +213,7 @@ h2 { font-size: 1.0625rem; font-weight: 600; letter-spacing: -.01em; }
         </li>
       </ul>
       <div class="premium">
-        <h2>Premium : 1 jour offert</h2>
+        <h2>Premium : 2 jour offert</h2>
         <p>Il s’ajoute automatiquement à votre temps restant. Vous n’avez rien à faire.</p>
       </div>
     </section>
@@ -222,7 +222,7 @@ h2 { font-size: 1.0625rem; font-weight: 600; letter-spacing: -.01em; }
 
 <script>
   // 15h à Paris le 30 décembre (UTC+1 en hiver). À changer aussi dans le texte si l'heure bouge.
-  const RETURN_AT = new Date("2026-12-30T16:00:00+01:00").getTime();
+  const RETURN_AT = new Date("2026-12-30T17:00:00+01:00").getTime();
   const pad = (n) => String(n).padStart(2, "0");
   const el = (id) => document.getElementById(id);
   let timer;
